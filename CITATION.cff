@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the associated study when using these results."
+type: software
+title: "Sensitivity of Peak Load Rankings to Resistance Mapping in Image-Based Phase-Field Models of Reclaimed Rubber Blends"
+authors:
+  - family-names: Zanganeh
+    given-names: Ali
+  - family-names: Pircheraghi
+    given-names: Gholamreza
+version: "1.0.0"
